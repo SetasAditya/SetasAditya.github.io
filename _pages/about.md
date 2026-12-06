@@ -31,6 +31,12 @@ redirect_from:
 <p>I work on coordinating CoBot’s mobile base and arm. In a simulated apartment, CoBot picks up a mustard bottle, carries it across the room, and places it at a target. I also contributed the fixed-base Kinova Gen3 and Robotiq gripper integration to NVIDIA RoboLab.</p>
 <div class="links"><a href="/assets/research/cobot-demo.gif">View the hardware demo sequence</a><a href="https://github.com/NVlabs/RoboLab/pull/23">RoboLab contribution</a></div></div>
 </article>
+<article class="project" id="stream">
+<figure><a href="/assets/research/stream-overview.jpg"><img src="/assets/research/stream-overview.jpg" alt="STREAM overview showing training on human trajectories, crowd simulation, and planned robot evaluations" loading="lazy"></a><figcaption>STREAM training and evaluation · Figure 1 from the draft</figcaption></figure>
+<div><p class="meta">Social navigation · RSS 2027 submission</p><h3>STREAM: Learning Reactive Multi-Agent Pedestrian Motion Models for Social Navigation</h3>
+<p>Can a robot learn to navigate a crowd from recordings of people walking among one another? We train a graph-based model to predict how pedestrians move together. In simulation, each pedestrian updates their motion as the robot moves. We study whether navigation policies trained in these reactive crowds transfer to new settings.</p>
+<div class="links"><a href="/assets/research/stream-overview.jpg">View the model overview</a></div></div>
+</article>
 <article class="project" id="grl-snam">
 <figure><a href="https://cvc-lab.github.io/projects/grl-snam/"><img src="https://cvc-lab.github.io/static/982f55a1370c86115c2bd19d1bd08aae/9b204/hero.png" alt="GRL-SNAM trajectory through a cluttered environment" loading="lazy"></a><figcaption>Deformable robot trajectory · GRL-SNAM</figcaption></figure>
 <div><p class="meta">ICLR 2026</p><h3>How much of a room does a robot need to map?</h3>
@@ -42,9 +48,8 @@ redirect_from:
 <section class="section" id="-news">
 <h2>News</h2>
 <ul class="news">
-<li><time datetime="2026-12">Dec 2026</time><span>We submitted work on integrated footstep and manipulation planning and on STREAM, a model of how pedestrians move and react during social navigation.</span></li>
-<li><time datetime="2026-11">Nov 2026</time><span>I built a pick–carry–place task for CoBot in a scanned apartment, with a recorded trajectory for replay in RoboLab.</span></li>
-<li><time datetime="2026-08">Aug 2026</time><span>I started my Ph.D. in Computer Science at UT Austin. My <a href="https://github.com/NVlabs/RoboLab/pull/23">Kinova Gen3 contribution</a> was also merged into RoboLab.</span></li>
+<li><time datetime="2026-12">Dec 2026</time><span>We submitted two papers to Robotics: Science and Systems (RSS 2027), one on <a href="#humanoid">humanoid task and motion planning with integrated footsteps</a> and one on <a href="#stream">reactive pedestrian motion modeling for social navigation</a>.</span></li>
+<li><time datetime="2026-08">Aug 2026</time><span>I started my Ph.D. in Computer Science at UT Austin.</span></li>
 <li><time datetime="2026-05">May 2026</time><span>I completed my M.S. in Computer Science at UT Austin.</span></li>
 <li><time datetime="2026">2026</time><span>Our paper <a href="#grl-snam">GRL-SNAM</a> was published at ICLR.</span></li>
 <li><time datetime="2025-05">May 2025</time><span>Our work on dynamic metric space data maintenance was accepted to ECML PKDD.</span></li>
