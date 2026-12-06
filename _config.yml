@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Aditya Sai Ellendula"
-description              : 
+description              : "Aditya Sai Ellendula is a Computer Science Ph.D. student at UT Austin studying mobile manipulation, humanoid planning, and robot learning."
 repository               : "SetasAditya/SetasAditya.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -22,8 +22,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Aditya Sai Ellendula"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              : "Master's Student at University of Texas at Austin"
+  avatar           : "assets/research/aditya-t2.jpg"
+  bio              : "Computer Science Ph.D. student at UT Austin"
   location         : "Austin, Texas, USA"
   employer         :
   pubmed           : 
