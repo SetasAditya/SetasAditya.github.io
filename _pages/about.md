@@ -21,7 +21,7 @@ redirect_from:
 <h2>Selected research</h2>
 <article class="project" id="humanoid">
 <figure><a href="/assets/research/floor-transfer.jpg"><img src="/assets/research/floor-transfer.jpg" alt="Three simulated humanoid poses show a floor pickup and placement" loading="lazy"></a><figcaption>Whole-body floor transfer · simulation</figcaption></figure>
-<div><p class="meta">Task and motion planning</p><h3>Where should a humanoid step to manipulate an object?</h3>
+<div><p class="meta">Task and motion planning · RSS 2027 submission</p><h3>Where should a humanoid step to manipulate an object?</h3>
 <p>A stance that works for picking up an object can leave the robot unable to place it. In <em>Humanoid Task and Motion Planning with Integrated Footstep Planning</em>, we study how to choose footsteps and manipulation actions together, including steps taken while carrying an object.</p>
 <div class="links"><a href="/assets/research/t2-transfer.mp4">Watch the simulated transfer</a></div></div>
 </article>
@@ -43,12 +43,18 @@ redirect_from:
 <p>In GRL-SNAM, a deformable robot learns an energy landscape from local observations. It uses that landscape to steer, decide where to sense, and change shape to squeeze through narrow passages.</p>
 <div class="links"><a href="https://openreview.net/forum?id=KcC5mwfGf0">Paper</a><a href="https://cvc-lab.github.io/projects/grl-snam/">Project</a><a href="https://github.com/CVC-Lab/GRL-SNAM">Code</a></div></div>
 </article>
+<article class="project" id="expertmuon">
+<div><p class="meta">Language model optimization · ICLR 2027 submission</p><h3>ExpertMuon-Compass</h3></div>
+<div><p>In a mixture-of-experts language model, each expert sees a different stream of tokens. Should every expert take the same size training step? Compass adjusts each expert’s step size according to how closely its proposed update aligns with its current gradient. It preserves Muon’s update direction. We found the adjustment especially helpful when the training data shifted, for example when languages arrived in separate blocks.</p>
+<div class="links"><a href="https://arxiv.org/abs/2610.04140">Preprint</a><a href="https://openreview.net/forum?id=TZhaKP3ihm">OpenReview</a></div></div>
+</article>
 </section>
 
 <section class="section" id="-news">
 <h2>News</h2>
 <ul class="news">
 <li><time datetime="2026-12">Dec 2026</time><span>We submitted two papers to Robotics: Science and Systems (RSS 2027), one on <a href="#humanoid">humanoid task and motion planning with integrated footsteps</a> and one on <a href="#stream">reactive pedestrian motion modeling for social navigation</a>.</span></li>
+<li><time datetime="2026-09">Sep 2026</time><span>We submitted <a href="#expertmuon">ExpertMuon-Compass</a>, our work on choosing step sizes for individual experts in mixture-of-experts training, to ICLR 2027.</span></li>
 <li><time datetime="2026-08">Aug 2026</time><span>I started my Ph.D. in Computer Science at UT Austin.</span></li>
 <li><time datetime="2026-05">May 2026</time><span>I completed my M.S. in Computer Science at UT Austin.</span></li>
 <li><time datetime="2026">2026</time><span>Our paper <a href="#grl-snam">GRL-SNAM</a> was published at ICLR.</span></li>
@@ -58,6 +64,7 @@ redirect_from:
 <section class="section" id="-publications">
 <h2>Publications &amp; preprints</h2>
 <ul class="pubs">
+<li><a href="https://arxiv.org/abs/2610.04140">ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training</a><small>Omatharv Bharat Vaidya, Ashwin Vinod, Pedram Akbarian, Aditya Sai Ellendula, Connor Thomas Jerzak, Nhat Ho · Preprint, 2026 · Submitted to ICLR 2027</small></li>
 <li><a href="https://openreview.net/forum?id=KcC5mwfGf0">GRL-SNAM: Geometric Reinforcement Learning with Differential Hamiltonians for Navigation and Mapping in Unknown Environments</a><small>Aditya Sai Ellendula, Yi Wang, Minh Nguyen, Chandrajit Bajaj · ICLR 2026</small></li>
 <li><a href="https://arxiv.org/abs/2504.18003">Self-Balancing, Memory Efficient, Dynamic Metric Space Data Maintenance, for Rapid Multi-Kernel Estimation</a><small>Aditya S Ellendula, Chandrajit Bajaj · ECML PKDD 2025</small></li>
 <li><a href="https://arxiv.org/abs/2503.18668">Geometric Preference Elicitation for Minimax Regret Optimization in Uncertainty Matroids</a><small>Aditya S Ellendula, A K Pujari, V Kumar, V R Kagita</small></li>
